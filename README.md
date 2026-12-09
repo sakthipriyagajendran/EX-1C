@@ -89,6 +89,7 @@ disp("Output saved as clean_audio.wav");
 
 **OUTPUT**
 
+<img width="560" height="420" alt="image" src="https://github.com/user-attachments/assets/1794af9a-8a3d-48e8-8a71-2a1d475df46f" />
 
 # RESULT: 
 Thus, the analysis of the audio signal for noise removal was successfully performed using Scilab. The noisy audio signal was analysed using FFT, unwanted high-frequency components were reduced using a low-pass filter, and the filtered audio signal was reconstructed and saved successfully
